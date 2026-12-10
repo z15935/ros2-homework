@@ -1,0 +1,6 @@
+/home/binggan/Desktop/model/scripts/factory_suction/build/CMakeFiles/uninstall.dir
+/home/binggan/Desktop/model/scripts/factory_suction/build/CMakeFiles/factory_suction_uninstall.dir
+/home/binggan/Desktop/model/scripts/factory_suction/build/CMakeFiles/factory_suction.dir
+/home/binggan/Desktop/model/scripts/factory_suction/build/CMakeFiles/test.dir
+/home/binggan/Desktop/model/scripts/factory_suction/build/CMakeFiles/edit_cache.dir
+/home/binggan/Desktop/model/scripts/factory_suction/build/CMakeFiles/rebuild_cache.dir

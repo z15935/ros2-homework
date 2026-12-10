@@ -1,0 +1,42 @@
+[INFO] [launch]: All log files can be found below /home/binggan/.ros/log/2026-11-27-09-46-17-258804-binggan-virtual-machine-12494
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [12499]
+[INFO] [spawn_entity.py-2]: process started with pid [12501]
+[robot_state_publisher-1] [INFO] [1795743977.933056829] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-1] [INFO] [1795743977.933312820] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-1] [INFO] [1795743977.933328930] [robot_state_publisher]: got segment base_top_link
+[robot_state_publisher-1] [INFO] [1795743977.933338718] [robot_state_publisher]: got segment body_back_link
+[robot_state_publisher-1] [INFO] [1795743977.933347976] [robot_state_publisher]: got segment body_link
+[robot_state_publisher-1] [INFO] [1795743977.933356692] [robot_state_publisher]: got segment front_holder_link
+[robot_state_publisher-1] [INFO] [1795743977.933364998] [robot_state_publisher]: got segment front_link
+[robot_state_publisher-1] [INFO] [1795743977.933373604] [robot_state_publisher]: got segment head_link
+[robot_state_publisher-1] [INFO] [1795743977.933381969] [robot_state_publisher]: got segment kinect2_camera_frame
+[robot_state_publisher-1] [INFO] [1795743977.933390846] [robot_state_publisher]: got segment kinect2_dock
+[robot_state_publisher-1] [INFO] [1795743977.933399633] [robot_state_publisher]: got segment kinect2_front_frame
+[robot_state_publisher-1] [INFO] [1795743977.933407998] [robot_state_publisher]: got segment kinect2_head_frame
+[robot_state_publisher-1] [INFO] [1795743977.933416204] [robot_state_publisher]: got segment kinect2_ir_optical_frame
+[robot_state_publisher-1] [INFO] [1795743977.933425221] [robot_state_publisher]: got segment kinect2_rgb_optical_frame
+[robot_state_publisher-1] [INFO] [1795743977.933433717] [robot_state_publisher]: got segment laser_link
+[robot_state_publisher-1] [INFO] [1795743977.933442122] [robot_state_publisher]: got segment mani_elbow
+[robot_state_publisher-1] [INFO] [1795743977.933449847] [robot_state_publisher]: got segment mani_forearm
+[robot_state_publisher-1] [INFO] [1795743977.933458203] [robot_state_publisher]: got segment mani_left_finger
+[robot_state_publisher-1] [INFO] [1795743977.933466348] [robot_state_publisher]: got segment mani_left_finger_tip
+[robot_state_publisher-1] [INFO] [1795743977.933474163] [robot_state_publisher]: got segment mani_lift
+[robot_state_publisher-1] [INFO] [1795743977.933482629] [robot_state_publisher]: got segment mani_right_finger
+[robot_state_publisher-1] [INFO] [1795743977.933490874] [robot_state_publisher]: got segment mani_right_finger_tip
+[spawn_entity.py-2] [INFO] [1795743979.000627568] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-2] [INFO] [1795743979.001939813] [spawn_entity]: Loading entity published on topic robot_description
+[spawn_entity.py-2] [INFO] [1795743979.010712408] [spawn_entity]: Waiting for entity xml on robot_description
+[spawn_entity.py-2] [INFO] [1795743979.022236993] [spawn_entity]: Waiting for service /spawn_entity, timeout = 180
+[spawn_entity.py-2] [INFO] [1795743979.023359813] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-2] [INFO] [1795743979.036022481] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-2] [INFO] [1795743981.225299366] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [wpb_home_mani]
+[INFO] [spawn_entity.py-2]: process has finished cleanly [pid 12501]
+[INFO] [ros2-3]: process started with pid [12531]
+[ros2-3] Successfully loaded controller joint_state_broadcaster into state active
+[INFO] [ros2-3]: process has finished cleanly [pid 12531]
+[INFO] [ros2-4]: process started with pid [12559]
+[ros2-4] [INFO] [1795743987.517541637] [_ros2cli_12559]: waiting for service /controller_manager/load_controller to become available...
+[ros2-4] Successfully loaded controller manipulator_controller into state active
+[INFO] [ros2-4]: process has finished cleanly [pid 12559]
+[INFO] [wpb_home_mani_sim-5]: process started with pid [12592]

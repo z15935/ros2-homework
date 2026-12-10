@@ -1,0 +1,14 @@
+{"event": "NAV_START", "elapsed_s": 6.54, "stage": "pickup", "target": [-8.9, -3.0, 0.0]}
+{"event": "NAV_RESULT", "elapsed_s": 106.81, "stage": "pickup", "status": 4, "error_m": 0.21895473026626863}
+{"event": "VISION_LOCALIZED", "elapsed_s": 109.81, "samples": 5, "label_odom": [-7.607722836583875, -3.00017555531685, 0.6189124891830367], "distance_m": 1.3613451454581018}
+{"event": "BOX_MEASUREMENT", "elapsed_s": 109.84, "stage": "initial", "xyz": [-7.550000819599123, -2.99999904840726, 0.6000005785879667]}
+{"event": "SUCTION", "elapsed_s": 116.0, "enabled": true}
+{"event": "APPROACH_ALIGNED", "elapsed_s": 139.43, "forward_m": 0.6348872186849979, "lateral_m": -0.01060016792265897}
+{"event": "BOX_MEASUREMENT", "elapsed_s": 149.54, "stage": "lifted", "xyz": [-7.500997092906006, -3.0137705675477204, 0.6931561470235488]}
+{"event": "NAV_START", "elapsed_s": 149.55, "stage": "loaded_delivery", "target": [3.0, -2.1, 0.0]}
+{"event": "NAV_RESULT", "elapsed_s": 330.53, "stage": "loaded_delivery", "status": 4, "error_m": 0.24761686159424132}
+{"event": "BOX_MEASUREMENT", "elapsed_s": 330.54, "stage": "carried", "xyz": [3.6675026196766503, -2.0259046320136584, 0.6931692015459133]}
+{"event": "SUCTION", "elapsed_s": 330.55, "enabled": false}
+{"event": "BOX_MEASUREMENT", "elapsed_s": 338.59, "stage": "released", "xyz": [3.6679908599214053, -2.0261410428369144, 0.06999523902702018]}
+{"event": "MISSION_RESULT", "elapsed_s": 338.61, "passed": true, "drop_error_m": 0.07601852796476759, "cargo_displacement_m": 11.260183690189306}
+{"event": "STOP_COMMAND_SENT", "elapsed_s": 341.05, "odom_drift_m": 1.1546277944136669e-05}

@@ -1,0 +1,103 @@
+Gazebo multi-robot simulator, version 11.10.2
+Copyright (C) 2012 Open Source Robotics Foundation.
+Released under the Apache 2 License.
+http://gazebosim.org
+
+[1;33m[Wrn] [gazebo_ros_init.cpp:178] [0m[1;33m
+#     # ####### ####### ###  #####  #######
+##    # #     #    #     #  #     # #
+# #   # #     #    #     #  #       #
+#  #  # #     #    #     #  #       #####
+#   # # #     #    #     #  #       #
+#    ## #     #    #     #  #     # #
+#     # #######    #    ###  #####  #######
+
+This version of Gazebo, now called Gazebo classic, reaches end-of-life
+in January 2025. Users are highly encouraged to migrate to the new Gazebo
+using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration?utm_source=gazebo_ros_pkgs&utm_medium=cli)
+
+[0m[1;33m
+[0m[1;33m[0m[1;33m[0m[INFO] [1795745269.458885997] [gazebo.factory_state]: Publishing states of gazebo models at [/gazebo/model_states]
+[INFO] [1795745269.480490852] [gazebo.factory_state]: Publishing states of gazebo links at [/gazebo/link_states]
+[1;32m[Msg] [0m[1;32mWaiting for master.[0m[1;32m
+[0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mConnected to gazebo master @ [0m[1;32mhttp://127.0.0.1:54971[0m[1;32m
+[0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mPublicized address: [0m[1;32m192.168.237.128[0m[1;32m
+[0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mLoading world file [[0m[1;32m/home/binggan/Desktop/model/results/delivery-20261127-100742-MxZGCn/delivery.world[0m[1;32m][0m[1;32m
+[0m[1;32m[0m[1;32m[0m[INFO] [1795745277.566124274] [kinect2.kinect2_depth_control]: Publishing camera info to [/kinect2/sd/camera_info]
+[INFO] [1795745277.624957993] [kinect2.kinect2_depth_control]: Publishing depth camera info to [/kinect2/sd/depth/camera_info]
+[INFO] [1795745277.631093411] [kinect2.kinect2_depth_control]: Publishing pointcloud to [/kinect2/sd/points]
+[INFO] [1795745277.967915302] [kinect2.kinect2_qhd_rgb_controller]: Publishing camera info to [/kinect2/qhd/camera_info]
+[INFO] [1795745279.293279187] [base_controller]: Subscribed to [/cmd_vel]
+[INFO] [1795745279.335165266] [base_controller]: Advertise odometry on [/odom]
+[INFO] [1795745279.384406074] [base_controller]: Publishing odom transforms between [odom] and [base_footprint]
+[INFO] [1795745279.450655265] [gazebo_ros2_control]: Loading gazebo_ros2_control plugin
+[INFO] [1795745279.672163415] [gazebo_ros2_control]: Starting gazebo_ros2_control plugin in namespace: /
+[INFO] [1795745279.672382908] [gazebo_ros2_control]: Starting gazebo_ros2_control plugin in ros 2 node: gazebo_ros2_control
+[INFO] [1795745279.973035270] [gazebo_ros2_control]: connected to service!! robot_state_publisher
+[INFO] [1795745279.977482771] [gazebo_ros2_control]: Received urdf from param server, parsing...
+[INFO] [1795745279.977637422] [gazebo_ros2_control]: Loading parameter files /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/config/wpb_home_controller.yaml
+[INFO] [1795745280.075719164] [gazebo_ros2_control]: Loading joint: mani_base
+[INFO] [1795745280.075898101] [gazebo_ros2_control]: 	State:
+[INFO] [1795745280.075925182] [gazebo_ros2_control]: 		 position
+[INFO] [1795745280.075943045] [gazebo_ros2_control]: 			 found initial value: 0.000000
+[INFO] [1795745280.075961150] [gazebo_ros2_control]: 	Command:
+[INFO] [1795745280.075972571] [gazebo_ros2_control]: 		 position
+[INFO] [1795745280.091454597] [gazebo_ros2_control]: Loading joint: elbow_forearm
+[INFO] [1795745280.091636359] [gazebo_ros2_control]: 	State:
+[INFO] [1795745280.091670253] [gazebo_ros2_control]: 		 position
+[INFO] [1795745280.091689780] [gazebo_ros2_control]: 			 found initial value: 0.000000
+[INFO] [1795745280.091714206] [gazebo_ros2_control]: 	Command:
+[INFO] [1795745280.091730507] [gazebo_ros2_control]: 		 position
+[INFO] [1795745280.101571665] [gazebo_ros2_control]: Loading joint: palm_left_finger
+[INFO] [1795745280.102074060] [gazebo_ros2_control]: 	State:
+[INFO] [1795745280.102656767] [gazebo_ros2_control]: 		 position
+[INFO] [1795745280.102706381] [gazebo_ros2_control]: 			 found initial value: 0.000000
+[INFO] [1795745280.102948697] [gazebo_ros2_control]: 	Command:
+[INFO] [1795745280.102974385] [gazebo_ros2_control]: 		 position
+[INFO] [1795745280.122226297] [gazebo_ros2_control]: Loading joint: left_finger_tip
+[INFO] [1795745280.124677651] [gazebo_ros2_control]: 	State:
+[INFO] [1795745280.124713128] [gazebo_ros2_control]: 		 position
+[INFO] [1795745280.124733025] [gazebo_ros2_control]: 			 found initial value: 0.000000
+[INFO] [1795745280.124757882] [gazebo_ros2_control]: 	Command:
+[INFO] [1795745280.124774092] [gazebo_ros2_control]: 		 position
+[INFO] [1795745280.135445558] [gazebo_ros2_control]: Loading joint: palm_right_finger
+[INFO] [1795745280.135628954] [gazebo_ros2_control]: 	State:
+[INFO] [1795745280.135660683] [gazebo_ros2_control]: 		 position
+[INFO] [1795745280.135683035] [gazebo_ros2_control]: 			 found initial value: 0.000000
+[INFO] [1795745280.135708343] [gazebo_ros2_control]: 	Command:
+[INFO] [1795745280.135921755] [gazebo_ros2_control]: 		 position
+[INFO] [1795745280.150714218] [gazebo_ros2_control]: Loading joint: right_finger_tip
+[INFO] [1795745280.150897663] [gazebo_ros2_control]: 	State:
+[INFO] [1795745280.150924824] [gazebo_ros2_control]: 		 position
+[INFO] [1795745280.150942537] [gazebo_ros2_control]: 			 found initial value: 0.000000
+[INFO] [1795745280.150964419] [gazebo_ros2_control]: 	Command:
+[INFO] [1795745280.150978736] [gazebo_ros2_control]: 		 position
+[INFO] [1795745280.193766397] [resource_manager]: Initialize hardware 'GazeboSimSystem' 
+[INFO] [1795745280.198907293] [resource_manager]: Successful initialization of hardware 'GazeboSimSystem'
+[INFO] [1795745280.199397966] [resource_manager]: 'configure' hardware 'GazeboSimSystem' 
+[INFO] [1795745280.199445576] [resource_manager]: Successful 'configure' of hardware 'GazeboSimSystem'
+[INFO] [1795745280.199468549] [resource_manager]: 'activate' hardware 'GazeboSimSystem' 
+[INFO] [1795745280.199487014] [resource_manager]: Successful 'activate' of hardware 'GazeboSimSystem'
+[INFO] [1795745280.199621768] [gazebo_ros2_control]: Loading controller_manager
+[WARN] [1795745280.685774144] [gazebo_ros2_control]:  Desired controller update period (0.01 s) is slower than the gazebo simulation period (0.001 s).
+[INFO] [1795745280.698399298] [gazebo_ros2_control]: Loaded gazebo_ros2_control.
+[INFO] [1795745282.540483988] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[INFO] [1795745283.150544744] [controller_manager]: Configuring controller 'joint_state_broadcaster'
+[INFO] [1795745283.151458214] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[1;33m[Wrn] [Publisher.cc:135] [0m[1;33mQueue limit reached for topic [0m[1;33m/gazebo/factory_world/pose/local/info[0m[1;33m, deleting message. [0m[1;33mThis warning is printed only once.[0m[1;33m
+[0m[1;33m[0m[1;33m[0m[INFO] [1795745286.806710068] [controller_manager]: Loading controller 'manipulator_controller'
+[INFO] [1795745287.412350475] [controller_manager]: Configuring controller 'manipulator_controller'
+[INFO] [1795745287.450522640] [manipulator_controller]: configure successful
+[INFO] [1795745287.550844880] [manipulator_controller]: activate successful
+[INFO] [1795745506.298623980] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1795745506.299872310] [controller_manager]: Shutdown request received....
+[INFO] [1795745506.300093506] [controller_manager]: Shutting down all controllers in the controller manager.
+[INFO] [1795745506.300205517] [controller_manager]: Deactivating controller 'joint_state_broadcaster'
+[INFO] [1795745506.300320413] [controller_manager]: Shutting down controller 'joint_state_broadcaster'
+[INFO] [1795745506.300433606] [controller_manager]: Deactivating controller 'manipulator_controller'
+[INFO] [1795745506.300493579] [controller_manager]: Shutting down controller 'manipulator_controller'
+[INFO] [1795745506.300572107] [resource_manager]: 'deactivate' hardware 'GazeboSimSystem' 
+[INFO] [1795745506.300606592] [resource_manager]: Successful 'deactivate' of hardware 'GazeboSimSystem'
+[INFO] [1795745506.300650545] [resource_manager]: 'shutdown' hardware 'GazeboSimSystem' 
+[INFO] [1795745506.300672536] [resource_manager]: Successful 'shutdown' of hardware 'GazeboSimSystem'
+[INFO] [1795745506.300685400] [controller_manager]: Shutting down the controller manager.

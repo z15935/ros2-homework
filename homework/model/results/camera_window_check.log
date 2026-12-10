@@ -1,0 +1,9 @@
+/usr/bin/xwd
+ROS node created
+Window initialized
+Starting WPB camera window
+ROS initialized
+ROS node created
+Window initialized
+/kinect2/qhd/image_raw: 960x540, frames=1
+/kinect2/qhd/image_raw: 960x540, frames=20
