@@ -1,9 +1,0 @@
-START geometry_msgs.msg.Vector3(x=-5.855368904521749, y=-0.42554231996250075, z=-6.048420032776986e-06) GOAL geometry_msgs.msg.Point(x=-2.3553689045217494, y=-0.42554231996250075, z=0.0)
-Traceback (most recent call last):
-  File "/tmp/factory_nav_verify.py", line 82, in <module>
-    main()
-  File "/tmp/factory_nav_verify.py", line 67, in main
-    result = wait(node, handle.get_result_async(), 150)
-  File "/tmp/factory_nav_verify.py", line 17, in wait
-    raise RuntimeError('Navigation action timed out')
-RuntimeError: Navigation action timed out
