@@ -1,0 +1,4 @@
+{"event": "NAV_START", "elapsed_s": 8.35, "stage": "pickup", "target": [-8.9, -3.0, 0.0]}
+{"event": "NAV_RESULT", "elapsed_s": 132.13, "stage": "pickup", "status": 4, "error_m": 0.16237081440525628}
+{"event": "MISSION_FAILED", "elapsed_s": 177.15, "reason": "only 0 valid observations of BOX-P01"}
+{"event": "STOP_COMMAND_SENT", "elapsed_s": 179.62, "odom_drift_m": 7.866387813243657e-06}

@@ -1,0 +1,55 @@
+[INFO] [launch]: All log files can be found below /home/binggan/.ros/log/2026-11-25-21-00-17-887153-binggan-virtual-machine-13774
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [13811]
+[INFO] [gzclient-2]: process started with pid [13813]
+[INFO] [robot_state_publisher-3]: process started with pid [13815]
+[INFO] [spawn_entity.py-4]: process started with pid [13817]
+[INFO] [async_slam_toolbox_node-5]: process started with pid [13819]
+[async_slam_toolbox_node-5] [INFO] [1795611660.492622792] [slam_toolbox]: Node using stack size 40000000
+[async_slam_toolbox_node-5] [INFO] [1795611661.865999356] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-5] [INFO] [1795611661.888664441] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[robot_state_publisher-3] [INFO] [1795611662.241900243] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-3] [INFO] [1795611662.257003339] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-3] [INFO] [1795611662.257052182] [robot_state_publisher]: got segment base_top_link
+[robot_state_publisher-3] [INFO] [1795611662.257065507] [robot_state_publisher]: got segment body_back_link
+[robot_state_publisher-3] [INFO] [1795611662.257076799] [robot_state_publisher]: got segment body_link
+[robot_state_publisher-3] [INFO] [1795611662.257087840] [robot_state_publisher]: got segment front_link
+[robot_state_publisher-3] [INFO] [1795611662.257098450] [robot_state_publisher]: got segment head_link
+[robot_state_publisher-3] [INFO] [1795611662.257108379] [robot_state_publisher]: got segment kinect2_camera_frame
+[robot_state_publisher-3] [INFO] [1795611662.257119280] [robot_state_publisher]: got segment kinect2_dock
+[robot_state_publisher-3] [INFO] [1795611662.257129850] [robot_state_publisher]: got segment kinect2_front_frame
+[robot_state_publisher-3] [INFO] [1795611662.257140330] [robot_state_publisher]: got segment kinect2_head_frame
+[robot_state_publisher-3] [INFO] [1795611662.257150379] [robot_state_publisher]: got segment kinect2_ir_optical_frame
+[robot_state_publisher-3] [INFO] [1795611662.257161229] [robot_state_publisher]: got segment kinect2_rgb_optical_frame
+[robot_state_publisher-3] [INFO] [1795611662.257171809] [robot_state_publisher]: got segment laser_link
+[INFO] [rviz2-6]: process started with pid [13855]
+[rviz2-6] [INFO] [1795611675.454563303] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-6] [INFO] [1795611675.454912978] [rviz2]: OpenGl version: 4.3 (GLSL 4.3)
+[spawn_entity.py-4] [INFO] [1795611677.764805099] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-4] [INFO] [1795611677.810161222] [spawn_entity]: Loading entity published on topic robot_description
+[rviz2-6] [INFO] [1795611677.980003648] [rviz2]: Stereo is NOT SUPPORTED
+[spawn_entity.py-4] [INFO] [1795611678.168209012] [spawn_entity]: Waiting for entity xml on robot_description
+[spawn_entity.py-4] [INFO] [1795611678.232934843] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-4] [INFO] [1795611678.233919666] [spawn_entity]: Waiting for service /spawn_entity
+[rviz2-6] [WARN] [1795611684.464782059] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[rviz2-6] [WARN] [1795611684.854381660] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[spawn_entity.py-4] [INFO] [1795611695.566714683] [spawn_entity]: Calling service /spawn_entity
+[gzserver-1] [INFO] [1795611698.607689286] [wpb_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[gzserver-1] [INFO] [1795611703.786688438] [kinect2.kinect2_depth_control]: Publishing camera info to [/kinect2/sd/camera_info]
+[gzserver-1] [INFO] [1795611703.917401709] [kinect2.kinect2_depth_control]: Publishing depth camera info to [/kinect2/sd/depth/camera_info]
+[gzserver-1] [INFO] [1795611703.981608940] [kinect2.kinect2_depth_control]: Publishing pointcloud to [/kinect2/sd/points]
+[gzserver-1] [INFO] [1795611704.415669314] [kinect2.kinect2_qhd_rgb_controller]: Publishing camera info to [/kinect2/qhd/camera_info]
+[spawn_entity.py-4] [INFO] [1795611708.937354415] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [wpb_home]
+[INFO] [spawn_entity.py-4]: process has finished cleanly [pid 13817]
+[gzserver-1] [INFO] [1795611711.733057477] [kinect2.kinect2_rgb_controller]: Publishing camera info to [/kinect2/hd/camera_info]
+[gzserver-1] [INFO] [1795611713.142948352] [base_controller]: Subscribed to [/cmd_vel]
+[gzserver-1] [INFO] [1795611713.160481405] [base_controller]: Advertise odometry on [/odom]
+[gzserver-1] [INFO] [1795611713.190961716] [base_controller]: Publishing odom transforms between [odom] and [base_footprint]
+[async_slam_toolbox_node-5] Info: clipped range threshold to be within minimum and maximum range!
+[async_slam_toolbox_node-5] Registering sensor: [Custom Described Lidar]
+[rviz2-6] [INFO] [1795611714.632479847] [rviz2]: Trying to create a map of size 257 x 277 using 1 swatches
+[rviz2-6] [ERROR] [1795611714.998081471] [rviz2]: Vertex Program:rviz/glsl120/indexed_8bit_image.vert Fragment Program:rviz/glsl120/indexed_8bit_image.frag GLSL link result : 
+[rviz2-6] active samplers with a different type refer to the same texture image unit
+[rviz2-6] [INFO] [1795611736.866694268] [rviz2]: Message Filter dropping message: frame 'laser_link' at time 0.261 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[gzclient-2] context mismatch in svga_surface_destroy
+[gzclient-2] context mismatch in svga_surface_destroy

@@ -1,0 +1,41 @@
+[INFO] [launch]: All log files can be found below /home/binggan/.ros/log/2026-11-27-10-07-51-967448-binggan-virtual-machine-14698
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [14703]
+[INFO] [spawn_entity.py-2]: process started with pid [14705]
+[robot_state_publisher-1] [INFO] [1795745273.029986002] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-1] [INFO] [1795745273.031024607] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-1] [INFO] [1795745273.031053812] [robot_state_publisher]: got segment base_top_link
+[robot_state_publisher-1] [INFO] [1795745273.031065124] [robot_state_publisher]: got segment body_back_link
+[robot_state_publisher-1] [INFO] [1795745273.031074391] [robot_state_publisher]: got segment body_link
+[robot_state_publisher-1] [INFO] [1795745273.031083608] [robot_state_publisher]: got segment front_holder_link
+[robot_state_publisher-1] [INFO] [1795745273.031092285] [robot_state_publisher]: got segment front_link
+[robot_state_publisher-1] [INFO] [1795745273.031101282] [robot_state_publisher]: got segment head_link
+[robot_state_publisher-1] [INFO] [1795745273.031109928] [robot_state_publisher]: got segment kinect2_camera_frame
+[robot_state_publisher-1] [INFO] [1795745273.031118755] [robot_state_publisher]: got segment kinect2_dock
+[robot_state_publisher-1] [INFO] [1795745273.031127531] [robot_state_publisher]: got segment kinect2_front_frame
+[robot_state_publisher-1] [INFO] [1795745273.031136468] [robot_state_publisher]: got segment kinect2_head_frame
+[robot_state_publisher-1] [INFO] [1795745273.031145164] [robot_state_publisher]: got segment kinect2_ir_optical_frame
+[robot_state_publisher-1] [INFO] [1795745273.031153911] [robot_state_publisher]: got segment kinect2_rgb_optical_frame
+[robot_state_publisher-1] [INFO] [1795745273.031162437] [robot_state_publisher]: got segment laser_link
+[robot_state_publisher-1] [INFO] [1795745273.031171364] [robot_state_publisher]: got segment mani_elbow
+[robot_state_publisher-1] [INFO] [1795745273.031209205] [robot_state_publisher]: got segment mani_forearm
+[robot_state_publisher-1] [INFO] [1795745273.031226217] [robot_state_publisher]: got segment mani_left_finger
+[robot_state_publisher-1] [INFO] [1795745273.031259870] [robot_state_publisher]: got segment mani_left_finger_tip
+[robot_state_publisher-1] [INFO] [1795745273.031278155] [robot_state_publisher]: got segment mani_lift
+[robot_state_publisher-1] [INFO] [1795745273.031288414] [robot_state_publisher]: got segment mani_right_finger
+[robot_state_publisher-1] [INFO] [1795745273.031296940] [robot_state_publisher]: got segment mani_right_finger_tip
+[spawn_entity.py-2] [INFO] [1795745274.601546902] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-2] [INFO] [1795745274.602892555] [spawn_entity]: Loading entity published on topic robot_description
+[spawn_entity.py-2] [INFO] [1795745274.613676398] [spawn_entity]: Waiting for entity xml on robot_description
+[spawn_entity.py-2] [INFO] [1795745274.632702334] [spawn_entity]: Waiting for service /spawn_entity, timeout = 180
+[spawn_entity.py-2] [INFO] [1795745274.635449574] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-2] [INFO] [1795745275.655295157] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-2] [INFO] [1795745278.302389194] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [wpb_home_mani]
+[INFO] [spawn_entity.py-2]: process has finished cleanly [pid 14705]
+[INFO] [ros2-3]: process started with pid [14740]
+[ros2-3] Successfully loaded controller joint_state_broadcaster into state active
+[INFO] [ros2-3]: process has finished cleanly [pid 14740]
+[INFO] [ros2-4]: process started with pid [14767]
+[ros2-4] Successfully loaded controller manipulator_controller into state active
+[INFO] [ros2-4]: process has finished cleanly [pid 14767]
+[INFO] [wpb_home_mani_sim-5]: process started with pid [14785]

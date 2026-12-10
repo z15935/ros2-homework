@@ -1,0 +1,1015 @@
+[INFO] [launch]: All log files can be found below /home/binggan/.ros/log/2026-11-27-09-46-33-319482-binggan-virtual-machine-12580
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [component_container_isolated-1]: process started with pid [12664]
+[component_container_isolated-1] [INFO] [1795743999.827792778] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[component_container_isolated-1] [INFO] [1795743999.859734889] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[component_container_isolated-1] [INFO] [1795743999.859855946] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[component_container_isolated-1] [INFO] [1795744000.002882316] [controller_server]: 
+[component_container_isolated-1] 	controller_server lifecycle node launched. 
+[component_container_isolated-1] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-1] [INFO] [1795744000.029868221] [controller_server]: Creating controller server
+[component_container_isolated-1] [INFO] [1795744000.153451253] [local_costmap.local_costmap]: 
+[component_container_isolated-1] 	local_costmap lifecycle node launched. 
+[component_container_isolated-1] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-1] [INFO] [1795744000.155147049] [local_costmap.local_costmap]: Creating Costmap
+[component_container_isolated-1] [INFO] [1795744000.166188683] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+[component_container_isolated-1] [INFO] [1795744000.209203738] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[component_container_isolated-1] [INFO] [1795744000.209373697] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[component_container_isolated-1] [INFO] [1795744000.209394326] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[component_container_isolated-1] [INFO] [1795744000.209666377] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[component_container_isolated-1] [INFO] [1795744000.364180520] [map_server]: 
+[component_container_isolated-1] 	map_server lifecycle node launched. 
+[component_container_isolated-1] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map_server' in container '/nav2_container'
+[component_container_isolated-1] [INFO] [1795744000.364265871] [map_server]: Creating
+[component_container_isolated-1] [INFO] [1795744000.364716627] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[component_container_isolated-1] [INFO] [1795744000.387185972] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[component_container_isolated-1] [INFO] [1795744000.387239212] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[component_container_isolated-1] [INFO] [1795744000.562069033] [smoother_server]: 
+[component_container_isolated-1] 	smoother_server lifecycle node launched. 
+[component_container_isolated-1] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-1] [INFO] [1795744000.568672509] [smoother_server]: Creating smoother server
+[component_container_isolated-1] [INFO] [1795744000.569733463] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[component_container_isolated-1] [INFO] [1795744000.582232550] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+[component_container_isolated-1] [INFO] [1795744000.588635108] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[component_container_isolated-1] [INFO] [1795744000.756808259] [amcl]: 
+[component_container_isolated-1] 	amcl lifecycle node launched. 
+[component_container_isolated-1] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-1] [INFO] [1795744000.758424606] [amcl]: Creating
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/amcl' in container '/nav2_container'
+[component_container_isolated-1] [INFO] [1795744000.792590455] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[component_container_isolated-1] [INFO] [1795744000.801473634] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[component_container_isolated-1] [INFO] [1795744000.801530722] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[component_container_isolated-1] [INFO] [1795744000.938133018] [planner_server]: 
+[component_container_isolated-1] 	planner_server lifecycle node launched. 
+[component_container_isolated-1] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-1] [INFO] [1795744000.947236391] [planner_server]: Creating
+[component_container_isolated-1] [INFO] [1795744001.114531172] [global_costmap.global_costmap]: 
+[component_container_isolated-1] 	global_costmap lifecycle node launched. 
+[component_container_isolated-1] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-1] [INFO] [1795744001.118955674] [global_costmap.global_costmap]: Creating Costmap
+[component_container_isolated-1] [INFO] [1795744001.145165997] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+[component_container_isolated-1] [INFO] [1795744001.158599115] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[component_container_isolated-1] [INFO] [1795744001.158647636] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[component_container_isolated-1] [INFO] [1795744001.677944198] [lifecycle_manager_localization]: Creating
+[component_container_isolated-1] [INFO] [1795744001.782752677] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[component_container_isolated-1] [INFO] [1795744001.790268518] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_localization' in container '/nav2_container'
+[component_container_isolated-1] [INFO] [1795744001.840699876] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[component_container_isolated-1] [INFO] [1795744001.844274071] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[component_container_isolated-1] [INFO] [1795744001.893740406] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[component_container_isolated-1] [INFO] [1795744001.893809015] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[component_container_isolated-1] [INFO] [1795744001.895311167] [map_server]: Configuring
+[component_container_isolated-1] [INFO] [1795744001.895431293] [map_io]: Loading yaml file: /home/binggan/Desktop/model/maps/factory_latest.yaml
+[component_container_isolated-1] [INFO] [1795744001.899300963] [map_io]: resolution: 0.05
+[component_container_isolated-1] [INFO] [1795744001.899395681] [map_io]: origin[0]: -9.97
+[component_container_isolated-1] [INFO] [1795744001.899409337] [map_io]: origin[1]: -6.95
+[component_container_isolated-1] [INFO] [1795744001.899418925] [map_io]: origin[2]: 0
+[component_container_isolated-1] [INFO] [1795744001.899428753] [map_io]: free_thresh: 0.25
+[component_container_isolated-1] [INFO] [1795744001.899437460] [map_io]: occupied_thresh: 0.65
+[component_container_isolated-1] [INFO] [1795744001.899448841] [map_io]: mode: trinary
+[component_container_isolated-1] [INFO] [1795744001.899458509] [map_io]: negate: 0
+[component_container_isolated-1] [INFO] [1795744001.912870998] [map_io]: Loading image_file: /home/binggan/Desktop/model/maps/factory_latest.pgm
+[component_container_isolated-1] [INFO] [1795744002.065464885] [map_io]: Read map /home/binggan/Desktop/model/maps/factory_latest.pgm: 399 X 279 map @ 0.05 m/cell
+[component_container_isolated-1] [INFO] [1795744002.107790333] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[component_container_isolated-1] [INFO] [1795744002.108607049] [amcl]: Configuring
+[component_container_isolated-1] [INFO] [1795744002.111577660] [amcl]: initTransforms
+[component_container_isolated-1] [INFO] [1795744002.154714078] [behavior_server]: 
+[component_container_isolated-1] 	behavior_server lifecycle node launched. 
+[component_container_isolated-1] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+[component_container_isolated-1] [INFO] [1795744002.275350862] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[component_container_isolated-1] [INFO] [1795744002.292031355] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[component_container_isolated-1] [INFO] [1795744002.292513701] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[component_container_isolated-1] [INFO] [1795744002.868197140] [amcl]: initPubSub
+[component_container_isolated-1] [INFO] [1795744002.913495024] [amcl]: Subscribed to map topic.
+[component_container_isolated-1] [INFO] [1795744002.949833530] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[component_container_isolated-1] [INFO] [1795744002.951455823] [map_server]: Activating
+[component_container_isolated-1] [INFO] [1795744002.955922365] [map_server]: Creating bond (map_server) to lifecycle manager.
+[component_container_isolated-1] [INFO] [1795744002.957543551] [amcl]: Received a 399 X 279 map @ 0.050 m/pix
+[component_container_isolated-1] [INFO] [1795744003.071508529] [bt_navigator]: 
+[component_container_isolated-1] 	bt_navigator lifecycle node launched. 
+[component_container_isolated-1] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-1] [INFO] [1795744003.071614799] [bt_navigator]: Creating
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+[component_container_isolated-1] [INFO] [1795744003.093704736] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[component_container_isolated-1] [INFO] [1795744003.095788721] [lifecycle_manager_localization]: Server map_server connected with bond.
+[component_container_isolated-1] [INFO] [1795744003.095842723] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[component_container_isolated-1] [INFO] [1795744003.098693729] [amcl]: Activating
+[component_container_isolated-1] [INFO] [1795744003.098952596] [amcl]: initialPoseReceived
+[component_container_isolated-1] [INFO] [1795744003.099041012] [amcl]: Setting pose (12.800000): -4.500 -0.500 0.000
+[component_container_isolated-1] [INFO] [1795744003.099998711] [amcl]: Creating bond (amcl) to lifecycle manager.
+[component_container_isolated-1] [INFO] [1795744003.103623441] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[component_container_isolated-1] [INFO] [1795744003.103673445] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[component_container_isolated-1] [INFO] [1795744003.133670753] [amcl]: createLaserObject
+[component_container_isolated-1] [INFO] [1795744003.231932004] [lifecycle_manager_localization]: Server amcl connected with bond.
+[component_container_isolated-1] [INFO] [1795744003.231999761] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[component_container_isolated-1] [INFO] [1795744003.232307900] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[component_container_isolated-1] [INFO] [1795744003.357021242] [waypoint_follower]: 
+[component_container_isolated-1] 	waypoint_follower lifecycle node launched. 
+[component_container_isolated-1] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-1] [INFO] [1795744003.359980101] [waypoint_follower]: Creating
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+[component_container_isolated-1] [INFO] [1795744003.387052534] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[component_container_isolated-1] [INFO] [1795744003.393596174] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[component_container_isolated-1] [INFO] [1795744003.393700670] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[component_container_isolated-1] [INFO] [1795744003.619110584] [velocity_smoother]: 
+[component_container_isolated-1] 	velocity_smoother lifecycle node launched. 
+[component_container_isolated-1] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+[component_container_isolated-1] [INFO] [1795744003.636821719] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[component_container_isolated-1] [INFO] [1795744003.636877113] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[component_container_isolated-1] [INFO] [1795744003.813942288] [lifecycle_manager_navigation]: Creating
+[component_container_isolated-1] [INFO] [1795744003.861254627] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_navigation' in container '/nav2_container'
+[component_container_isolated-1] [INFO] [1795744004.049943551] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[component_container_isolated-1] [INFO] [1795744004.050330828] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[component_container_isolated-1] [INFO] [1795744004.050734316] [controller_server]: Configuring controller interface
+[component_container_isolated-1] [INFO] [1795744004.054521742] [controller_server]: getting goal checker plugins..
+[component_container_isolated-1] [INFO] [1795744004.062891457] [controller_server]: Controller frequency set to 7.0000Hz
+[component_container_isolated-1] [INFO] [1795744004.063079861] [local_costmap.local_costmap]: Configuring
+[component_container_isolated-1] [INFO] [1795744004.131892114] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[component_container_isolated-1] [INFO] [1795744004.176868965] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[component_container_isolated-1] [INFO] [1795744004.258406386] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[component_container_isolated-1] [INFO] [1795744004.258527794] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[component_container_isolated-1] [INFO] [1795744004.269800323] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[component_container_isolated-1] [INFO] [1795744004.376841754] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[component_container_isolated-1] [INFO] [1795744004.392544502] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[component_container_isolated-1] [INFO] [1795744004.402346768] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[component_container_isolated-1] [INFO] [1795744004.409810681] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[component_container_isolated-1] [INFO] [1795744004.419896871] [controller_server]: Setting transform_tolerance to 0.200000
+[component_container_isolated-1] [INFO] [1795744004.560079447] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[component_container_isolated-1] [INFO] [1795744004.575925869] [controller_server]: Critic plugin initialized
+[component_container_isolated-1] [INFO] [1795744004.580772601] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[component_container_isolated-1] [INFO] [1795744004.592246318] [controller_server]: Critic plugin initialized
+[component_container_isolated-1] [INFO] [1795744004.595639551] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[component_container_isolated-1] [INFO] [1795744004.596334356] [controller_server]: Critic plugin initialized
+[component_container_isolated-1] [INFO] [1795744004.596609483] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[component_container_isolated-1] [INFO] [1795744004.596927881] [controller_server]: Critic plugin initialized
+[component_container_isolated-1] [INFO] [1795744004.603580712] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[component_container_isolated-1] [INFO] [1795744004.613756591] [controller_server]: Critic plugin initialized
+[component_container_isolated-1] [INFO] [1795744004.618509210] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[component_container_isolated-1] [INFO] [1795744004.632157732] [controller_server]: Critic plugin initialized
+[component_container_isolated-1] [INFO] [1795744004.638637236] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[component_container_isolated-1] [INFO] [1795744004.654148709] [controller_server]: Critic plugin initialized
+[component_container_isolated-1] [INFO] [1795744004.654273073] [controller_server]: Controller Server has FollowPath  controllers available.
+[component_container_isolated-1] [INFO] [1795744004.791928456] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[component_container_isolated-1] [INFO] [1795744004.793746642] [smoother_server]: Configuring smoother server
+[component_container_isolated-1] [INFO] [1795744004.902105104] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[component_container_isolated-1] [INFO] [1795744004.936977381] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[component_container_isolated-1] [INFO] [1795744005.044471559] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[component_container_isolated-1] [INFO] [1795744005.100277156] [planner_server]: Configuring
+[component_container_isolated-1] [INFO] [1795744005.100411588] [global_costmap.global_costmap]: Configuring
+[component_container_isolated-1] [INFO] [1795744005.183180323] [global_costmap.global_costmap]: Using plugin "static_layer"
+[component_container_isolated-1] [INFO] [1795744005.202939557] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[component_container_isolated-1] [INFO] [1795744005.214158615] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[component_container_isolated-1] [INFO] [1795744005.214223296] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[component_container_isolated-1] [INFO] [1795744005.235716247] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[component_container_isolated-1] [INFO] [1795744005.277346381] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[component_container_isolated-1] [INFO] [1795744005.278666942] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[component_container_isolated-1] [INFO] [1795744005.301362041] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[component_container_isolated-1] [INFO] [1795744005.437003923] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 399 X 279 at 0.050000 m/pix
+[component_container_isolated-1] [INFO] [1795744005.444271237] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[component_container_isolated-1] [INFO] [1795744005.444333474] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[component_container_isolated-1] [INFO] [1795744005.455878930] [planner_server]: Planner Server has GridBased  planners available.
+[component_container_isolated-1] [INFO] [1795744005.613210038] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[component_container_isolated-1] [INFO] [1795744005.613991175] [behavior_server]: Configuring
+[component_container_isolated-1] [INFO] [1795744005.700069067] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[component_container_isolated-1] [INFO] [1795744005.708891071] [behavior_server]: Configuring spin
+[component_container_isolated-1] [INFO] [1795744005.799946705] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[component_container_isolated-1] [INFO] [1795744005.803899792] [behavior_server]: Configuring backup
+[component_container_isolated-1] [INFO] [1795744005.916862245] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[component_container_isolated-1] [INFO] [1795744005.919841863] [behavior_server]: Configuring drive_on_heading
+[component_container_isolated-1] [INFO] [1795744006.022023009] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[component_container_isolated-1] [INFO] [1795744006.027709904] [behavior_server]: Configuring assisted_teleop
+[component_container_isolated-1] [INFO] [1795744006.132453565] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[component_container_isolated-1] [INFO] [1795744006.136116177] [behavior_server]: Configuring wait
+[component_container_isolated-1] [INFO] [1795744006.206800919] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[component_container_isolated-1] [INFO] [1795744006.209165015] [bt_navigator]: Configuring
+[component_container_isolated-1] [INFO] [1795744007.086315365] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[component_container_isolated-1] [INFO] [1795744007.086936337] [waypoint_follower]: Configuring
+[component_container_isolated-1] [INFO] [1795744007.214954032] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[component_container_isolated-1] [INFO] [1795744007.231665439] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[component_container_isolated-1] [INFO] [1795744007.232783194] [velocity_smoother]: Configuring velocity smoother
+[component_container_isolated-1] [INFO] [1795744007.288940999] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[component_container_isolated-1] [INFO] [1795744007.289667143] [controller_server]: Activating
+[component_container_isolated-1] [INFO] [1795744007.289727927] [local_costmap.local_costmap]: Activating
+[component_container_isolated-1] [INFO] [1795744007.289751862] [local_costmap.local_costmap]: Checking transform
+[component_container_isolated-1] [INFO] [1795744007.289904589] [local_costmap.local_costmap]: start
+[component_container_isolated-1] [INFO] [1795744007.503375669] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[component_container_isolated-1] [INFO] [1795744007.621551943] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[component_container_isolated-1] [INFO] [1795744007.621769873] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[component_container_isolated-1] [INFO] [1795744007.623471455] [smoother_server]: Activating
+[component_container_isolated-1] [INFO] [1795744007.623538340] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[component_container_isolated-1] [INFO] [1795744007.757409703] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[component_container_isolated-1] [INFO] [1795744007.757487609] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[component_container_isolated-1] [INFO] [1795744007.758474003] [planner_server]: Activating
+[component_container_isolated-1] [INFO] [1795744007.758549554] [global_costmap.global_costmap]: Activating
+[component_container_isolated-1] [INFO] [1795744007.758568941] [global_costmap.global_costmap]: Checking transform
+[component_container_isolated-1] [INFO] [1795744007.758737468] [global_costmap.global_costmap]: start
+[component_container_isolated-1] [INFO] [1795744008.816461902] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[component_container_isolated-1] [INFO] [1795744008.834560571] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[component_container_isolated-1] [INFO] [1795744008.969952181] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[component_container_isolated-1] [INFO] [1795744008.970023996] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[component_container_isolated-1] [INFO] [1795744008.972712727] [behavior_server]: Activating
+[component_container_isolated-1] [INFO] [1795744008.972748004] [behavior_server]: Activating spin
+[component_container_isolated-1] [INFO] [1795744008.972782428] [behavior_server]: Activating backup
+[component_container_isolated-1] [INFO] [1795744008.972800723] [behavior_server]: Activating drive_on_heading
+[component_container_isolated-1] [INFO] [1795744008.972818516] [behavior_server]: Activating assisted_teleop
+[component_container_isolated-1] [INFO] [1795744008.972834236] [behavior_server]: Activating wait
+[component_container_isolated-1] [INFO] [1795744008.972856177] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[component_container_isolated-1] [INFO] [1795744009.114229441] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[component_container_isolated-1] [INFO] [1795744009.114296507] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[component_container_isolated-1] [INFO] [1795744009.114760449] [bt_navigator]: Activating
+[component_container_isolated-1] [INFO] [1795744009.987249239] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[component_container_isolated-1] [INFO] [1795744010.122817553] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[component_container_isolated-1] [INFO] [1795744010.122983745] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[component_container_isolated-1] [INFO] [1795744010.124799577] [waypoint_follower]: Activating
+[component_container_isolated-1] [INFO] [1795744010.124847937] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[component_container_isolated-1] [INFO] [1795744010.262260256] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[component_container_isolated-1] [INFO] [1795744010.262367277] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[component_container_isolated-1] [INFO] [1795744010.266251299] [velocity_smoother]: Activating
+[component_container_isolated-1] [INFO] [1795744010.266365453] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[component_container_isolated-1] [INFO] [1795744010.409792087] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[component_container_isolated-1] [INFO] [1795744010.409924776] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[component_container_isolated-1] [INFO] [1795744010.409952198] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[component_container_isolated-1] [INFO] [1795744019.818189341] [amcl]: initialPoseReceived
+[component_container_isolated-1] [INFO] [1795744019.818355633] [amcl]: Setting pose (20.500000): -6.000 -0.500 0.000
+[component_container_isolated-1] [INFO] [1795744020.509038677] [amcl]: initialPoseReceived
+[component_container_isolated-1] [WARN] [1795744020.509294718] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 20.900000 but the latest data is at time 20.887000, when looking up transform from frame [base_footprint] to frame [odom])
+[component_container_isolated-1] [INFO] [1795744020.509335134] [amcl]: Setting pose (20.900000): -6.000 -0.500 0.000
+[component_container_isolated-1] [INFO] [1795744021.172661531] [amcl]: initialPoseReceived
+[component_container_isolated-1] [WARN] [1795744021.172973447] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 21.300000 but the latest data is at time 21.287000, when looking up transform from frame [base_footprint] to frame [odom])
+[component_container_isolated-1] [INFO] [1795744021.173009054] [amcl]: Setting pose (21.300000): -6.000 -0.500 0.000
+[component_container_isolated-1] [INFO] [1795744021.859959557] [amcl]: initialPoseReceived
+[component_container_isolated-1] [WARN] [1795744021.860221449] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 21.700000 but the latest data is at time 21.687000, when looking up transform from frame [base_footprint] to frame [odom])
+[component_container_isolated-1] [INFO] [1795744021.860354599] [amcl]: Setting pose (21.700000): -6.000 -0.500 0.000
+[component_container_isolated-1] [INFO] [1795744022.511627996] [amcl]: initialPoseReceived
+[component_container_isolated-1] [INFO] [1795744022.511702055] [amcl]: Setting pose (22.000000): -6.000 -0.500 0.000
+[component_container_isolated-1] [INFO] [1795744023.230254787] [bt_navigator]: Begin navigating from current location (-6.01, -0.49) to (-8.90, -3.00)
+[component_container_isolated-1] [INFO] [1795744023.279381347] [controller_server]: Received a goal, begin computing control effort.
+[component_container_isolated-1] [WARN] [1795744023.279482427] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[component_container_isolated-1] [WARN] [1795744023.731143575] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744024.424395400] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744024.632936082] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744025.323632019] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744025.425773736] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744025.722349181] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744026.423562625] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744027.064490388] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744027.078962014] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744027.086848091] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744027.425645068] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744027.520994584] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744027.797439639] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744028.570481796] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744029.484375245] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-1] [INFO] [1795744029.567996562] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744029.727796539] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744029.888641761] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744030.566248639] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744031.557064022] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-1] [INFO] [1795744031.709742310] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744032.713824657] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744033.028339710] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744033.713063812] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744033.968635593] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744034.711609736] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744035.708676442] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744035.852089500] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744036.028340617] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744036.852070731] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744037.853204304] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744038.848077711] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744038.904277782] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744038.995318079] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744039.871331297] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-1] [INFO] [1795744039.994698021] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744040.996110625] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744041.997253659] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744042.569330193] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744042.957669768] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744042.998261987] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744044.137445516] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744045.137302435] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744045.718354152] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744046.139362887] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744047.137452614] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744047.312020852] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744048.137989686] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744049.139253210] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744049.804083781] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744050.283107589] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744050.424966456] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744050.604221650] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744051.280654463] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744052.281105387] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744053.280481783] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744054.280175742] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744055.281057816] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744056.423190406] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744056.654191304] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744057.425047716] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744058.430520357] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744058.908382645] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744059.090473027] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744059.229072042] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744059.426465751] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744059.468885931] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744059.602521224] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744059.836252613] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744060.423558423] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744061.165891323] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744061.425368933] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744061.608432632] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744061.871784551] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744061.880166037] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744061.883393051] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744061.896366049] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744062.568302830] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744063.565862905] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744063.723692647] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744063.952939736] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744064.568734530] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744065.566673931] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744066.308363503] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744066.570226809] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744067.566870037] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744068.709609515] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744069.143372432] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744069.709495873] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744070.613204080] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744070.709148021] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744070.877564696] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744071.329800890] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744071.639497324] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744071.715621165] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744072.061771435] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744072.125387175] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744072.182630810] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744072.227472633] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744072.665301312] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744072.711468651] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744073.710747493] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744073.713342815] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744074.292069712] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744074.293278844] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744074.589964559] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744074.593590828] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744074.616471186] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744074.715015933] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744074.729741807] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744075.313503328] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744075.858865209] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744076.855760697] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744077.167857953] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744077.206384946] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744077.854048912] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744077.902640746] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744078.314110705] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744078.803179018] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744078.853578894] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744079.053771724] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744079.851869382] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744080.365394133] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744080.374053737] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744080.843445935] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744080.851587956] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744081.995406013] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744083.004748727] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744083.254289608] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744083.994684260] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744084.394714737] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744084.581558176] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744084.995947392] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744085.005229707] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744085.094950697] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744085.723070181] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744085.996041198] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744086.997020250] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744088.025464353] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744088.139659411] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744088.924819966] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744089.139062548] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744089.702743706] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744090.138141263] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744090.443713799] [controller_server]: Reached the goal!
+[component_container_isolated-1] [INFO] [1795744090.474625453] [bt_navigator]: Goal succeeded
+[component_container_isolated-1] [INFO] [1795744131.606983810] [bt_navigator]: Begin navigating from current location (-8.19, -2.85) to (3.00, -2.10)
+[component_container_isolated-1] [WARN] [1795744131.627825304] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-1] [INFO] [1795744131.639798168] [controller_server]: Received a goal, begin computing control effort.
+[component_container_isolated-1] [WARN] [1795744132.507635855] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744132.783747793] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744133.107574397] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744133.723718041] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744133.731897956] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744133.783753855] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744133.910653970] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744134.428766345] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744134.498513027] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744134.786576162] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744135.926546452] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744136.926584909] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744137.928586381] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744138.899677779] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744139.009446415] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744139.017867323] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744139.073045830] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744139.077465277] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744139.108614257] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744139.527950913] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744139.797658820] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744140.071223146] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744141.069706112] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744142.213118593] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744143.099280234] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744143.214763255] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744144.165031751] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744144.170188799] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744144.216881476] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744145.219666087] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744145.868785862] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744146.218305135] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744146.230310021] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744146.259196308] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744146.356421501] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744146.427562134] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744147.286107921] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-1] [INFO] [1795744147.355675506] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744148.354683210] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744149.347627707] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744149.357687180] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744149.397418820] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744149.498354063] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744149.667441363] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744149.929216905] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744150.007741818] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744150.040448377] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744150.108313444] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744150.117486658] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744150.140322031] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744150.148341927] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744150.158494951] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744150.168163209] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744150.190867092] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744150.228876879] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744150.369395985] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744150.498350487] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744150.723060813] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744150.727881870] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744150.968401422] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744150.979045261] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744151.498893128] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744152.643397668] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744153.643092613] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744154.604621074] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-1] [WARN] [1795744154.608175300] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744154.640568245] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744155.667942761] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744155.786092918] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744156.401989732] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744156.786182466] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744157.783265423] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744158.787029580] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744158.788498512] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744159.932714149] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744160.528938728] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744160.855788665] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744160.867499463] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744160.904340506] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-1] [WARN] [1795744160.907574114] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744160.918764064] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744160.930459183] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744160.969292045] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744162.071050126] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744162.868442397] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744163.074275372] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744164.069504959] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744165.080977120] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-1] [INFO] [1795744165.217675269] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744166.100355553] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744166.214195093] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744166.507628044] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744166.660575710] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744167.219174435] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744167.958082073] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744168.159198864] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744168.230052666] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744168.358553317] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744168.538221389] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744168.761005337] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744168.907512828] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744169.356741891] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744169.588252248] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744169.727540073] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744170.098411723] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744170.357490546] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744170.728602751] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744171.230353649] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744171.237898763] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744171.357575519] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744172.250093570] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744172.370426356] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744172.406912524] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744172.417296213] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744172.422611134] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744172.432656843] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744172.442472009] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744172.502843653] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744172.603572426] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744172.672752308] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744173.504952437] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744173.800146414] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744174.120397485] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744174.515891576] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744174.520448041] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744174.645116884] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744174.761032327] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744175.523643990] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744175.531488426] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744175.631473203] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744175.640815345] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744176.640434921] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744177.645252879] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744178.191881150] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744178.793220446] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744179.784405463] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744180.332275717] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744180.787956125] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744181.762044668] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-1] [INFO] [1795744181.785127091] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744182.926123542] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744183.488292301] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744183.492910448] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744183.802571296] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744183.926738782] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744184.929369798] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744185.822450200] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744186.068954093] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744186.991141899] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744187.069431036] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744187.361941559] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744187.740200493] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744188.016034806] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-1] [INFO] [1795744188.072772138] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744189.064639104] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744189.072990284] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744189.339433781] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744189.352570963] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744189.566465419] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744189.622858222] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744189.660466544] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744189.668718887] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744189.893338824] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744190.035670511] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744190.174998914] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744190.213172041] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744190.237333759] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744190.409135328] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744191.071835771] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744191.154481093] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744191.214551116] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744192.163517057] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744192.215337176] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744193.358239952] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744193.942141052] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744194.354826588] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744194.653613442] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744195.162319407] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744195.356240384] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744196.356394307] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744196.722250465] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744197.354938343] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744197.558097704] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744198.498196466] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744199.499651511] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744200.498525388] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744200.993368652] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744201.498329033] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744202.497310216] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744202.640962932] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744203.643193992] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744203.872653247] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744204.641780844] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744204.724331709] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744205.592521241] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744205.642334755] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744205.880886392] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744206.004547962] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744206.392860011] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744206.646321946] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744207.072848544] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744207.661428266] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744207.795104413] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744208.787116842] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744209.200961573] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744209.795580564] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744210.785417663] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744211.192610076] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744211.812414152] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744211.926447083] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744212.211560240] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744212.565273860] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744212.928460975] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744213.210914689] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744213.503052911] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744213.722556632] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744213.775576707] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744213.828625551] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744213.843343251] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744213.863928096] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744213.875940575] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744213.914979870] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744213.938178164] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744213.975906284] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744214.045081497] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744214.083923381] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744214.138725562] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744214.178371729] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744214.196028144] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744214.236862434] [controller_server]: Control loop missed its desired rate of 7.0000Hz
+[component_container_isolated-1] [WARN] [1795744214.239778967] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744214.274121413] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744214.911458456] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-1] [WARN] [1795744214.930096916] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744214.930642252] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744215.840438174] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744216.070879937] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744216.271333330] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744216.495178426] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744216.515453109] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744216.548920440] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744216.709306584] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744216.717840839] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744216.726089587] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744216.796516905] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744216.832223655] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744216.842881212] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744216.855317333] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744216.873724454] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744216.925416753] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744216.927794979] [controller_server]: Control loop missed its desired rate of 7.0000Hz
+[component_container_isolated-1] [WARN] [1795744216.997589382] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.006758861] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744217.069263444] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744217.076411663] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.195022989] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.376958379] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.463880272] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.527831920] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.569121171] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.577941018] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.584824079] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.595489701] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.618004320] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.666953111] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.672930209] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.690136653] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.702832682] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.711445725] [controller_server]: Control loop missed its desired rate of 7.0000Hz
+[component_container_isolated-1] [WARN] [1795744217.720079637] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.732327073] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.787049906] [controller_server]: Control loop missed its desired rate of 7.0000Hz
+[component_container_isolated-1] [WARN] [1795744217.844732242] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.851974047] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.861371515] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.886390001] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.909699073] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.934037722] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744217.996756867] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.044782519] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.070312702] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.087621028] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.108618359] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.120048955] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.171166669] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.210391264] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.277601368] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.215648803] [controller_server]: Control loop missed its desired rate of 7.0000Hz
+[component_container_isolated-1] [INFO] [1795744218.287400086] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744218.343132186] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.383217218] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.400550521] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.424410799] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.463393309] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.472365177] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.474884233] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.520531969] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.568405499] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.681210405] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.704856250] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.721307830] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.752542424] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.797176293] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.809014680] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.811934529] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.884640266] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.915211081] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744218.941898430] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.003523805] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.043588740] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.120411262] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.173040639] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.225438120] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.248195445] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.255574799] [controller_server]: Control loop missed its desired rate of 7.0000Hz
+[component_container_isolated-1] [WARN] [1795744219.259117028] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.265737635] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.285410782] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.314159011] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.336466681] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.377579436] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.397054951] [controller_server]: Control loop missed its desired rate of 7.0000Hz
+[component_container_isolated-1] [INFO] [1795744219.397457057] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744219.410614920] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.443500532] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.462394714] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.480371236] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.485882528] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.491672338] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.502359962] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.516841498] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.523572493] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.544078526] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.551541617] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.607748580] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.614488502] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.634187918] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.647070237] [controller_server]: Control loop missed its desired rate of 7.0000Hz
+[component_container_isolated-1] [WARN] [1795744219.672610269] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.681508844] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.701893900] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.739583459] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.746864518] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.761659147] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.778136591] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.819980942] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.841589988] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.870125912] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.880718312] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.894386093] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.909154890] [controller_server]: Control loop missed its desired rate of 7.0000Hz
+[component_container_isolated-1] [WARN] [1795744219.930263545] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.941557584] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.950556703] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.961558162] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744219.969505639] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744220.000752595] [controller_server]: Control loop missed its desired rate of 7.0000Hz
+[component_container_isolated-1] [WARN] [1795744220.058563724] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744220.127935498] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744220.256941389] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744220.279095836] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744220.363631044] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744220.479539400] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744220.510648342] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744220.701836656] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744220.781165330] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744220.864631402] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744220.949403344] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.113646840] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.128999865] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.145944041] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.207547616] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.229496767] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.280173974] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.353505443] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.361240476] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.390638657] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.450917476] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744221.504446865] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744221.521841950] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.703254911] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.711924430] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.902582342] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.921648537] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.925152886] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.939182904] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744221.944225314] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744222.091940776] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744222.503088709] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744223.021754920] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744223.024644924] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744223.506133856] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744223.521848261] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744224.508003092] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744225.502489468] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744226.559913833] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744226.644977952] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744227.647112437] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744228.241915924] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744228.344994933] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744228.376867222] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744228.420249691] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744228.647050272] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744229.237544494] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744229.562621332] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744229.570678926] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744229.647119989] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744229.852826602] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744229.867678375] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744229.899463675] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744230.260840663] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744230.617598577] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744230.647509999] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744231.098396646] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744231.150868079] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744231.193672451] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744231.393125334] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744231.789090459] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744232.164559038] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744232.176063528] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744232.182367756] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744232.231923773] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744232.408124714] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744232.680652838] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-1] [INFO] [1795744232.795106110] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744232.958690841] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744233.589155115] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744233.793063525] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744234.071449971] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744234.791071531] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744235.079100877] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744235.793041004] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744236.099311528] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744236.930649294] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744237.808168065] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744237.930493356] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744238.934248676] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744239.489618111] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744239.930837287] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744240.001702891] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744240.934335203] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744241.802969025] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744241.931370723] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744242.933282090] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744243.073107743] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744243.529867976] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744244.073247674] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744244.151856349] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744245.073305767] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744245.291670254] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744245.410682991] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744246.079047676] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744246.281033529] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744246.821870735] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744247.074313262] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744247.701386937] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744248.076984467] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744249.222319444] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744250.221165155] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744250.353412018] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744250.461672275] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744250.464661972] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744250.497886626] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744250.504038809] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744250.963555890] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744251.083463852] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744251.222332226] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744252.163972713] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744252.224438197] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744252.627058193] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744252.928529347] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744253.126595306] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744253.174293860] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-1] [INFO] [1795744253.216268081] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744253.646900719] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744253.656558538] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744254.084074616] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744254.222148342] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744254.793426183] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744254.813486411] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744254.904542317] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744255.361961839] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744256.276769372] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744256.368580028] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744257.360693388] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744257.723550630] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744258.360591866] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744259.124840802] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744259.361347285] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744260.360502389] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744261.366223423] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744261.504066695] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744261.805333074] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744261.822529710] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744261.825372145] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744262.104546962] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744262.502759905] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744263.502950866] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744263.968140835] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744264.502219908] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744264.823669432] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744265.502119730] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744266.264860068] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744266.507198113] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744266.995752336] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744267.646042791] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744268.645192938] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744268.725157405] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744268.804360911] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744269.533889422] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744269.645504252] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744270.464394844] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744270.645294541] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744271.645637493] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744272.524966070] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744272.706928962] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744272.789139544] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744272.964305000] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744273.124251820] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744273.792474141] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744273.843761257] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744274.787347693] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744275.788211611] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744275.825968538] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744276.789255124] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744277.934062961] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744278.463489522] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744278.931966994] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744279.930575140] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744280.124612137] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744280.204135757] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744280.723669704] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744280.932093082] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744281.728948731] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744281.733461778] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744281.923993128] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-1] [WARN] [1795744281.924622016] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744282.074203953] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744283.074814293] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744284.064607296] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744284.078948553] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744285.082146762] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744285.224137116] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744286.073829192] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744287.073544500] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744288.217766300] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744289.216632596] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744290.218460671] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744291.222323982] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744292.217684614] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744292.224753837] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744292.633484689] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744293.363351777] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744294.360061184] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744295.233777136] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744295.359629490] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744296.118422294] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744296.360471151] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744297.361562861] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744298.505180870] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744299.502787145] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744299.505568415] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744299.597876544] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744300.503021055] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744300.903737655] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744301.164274743] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744301.505108554] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744302.503365860] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744303.502322255] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744304.645040777] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [ERROR] [1795744304.792528520] [controller_server]: Failed to make progress
+[component_container_isolated-1] [WARN] [1795744304.792767209] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[component_container_isolated-1] [INFO] [1795744304.806421234] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[component_container_isolated-1] [WARN] [1795744304.814309288] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744304.814950594] [controller_server]: Received a goal, begin computing control effort.
+[component_container_isolated-1] [INFO] [1795744305.674418562] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744306.369169229] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744306.375697325] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744306.462062741] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744306.674979963] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744307.675786459] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744308.675487821] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744309.063454599] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744309.423527264] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744309.523511892] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744309.672830241] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744310.674356883] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744311.815889027] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744312.818167006] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744313.816366019] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744314.823752908] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744315.818588018] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744316.823070353] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744317.958823057] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [WARN] [1795744318.726783771] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744318.736088703] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744318.743649652] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [WARN] [1795744318.905216695] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_isolated-1] [INFO] [1795744318.963341599] [controller_server]: Passing new path to controller.
+[component_container_isolated-1] [INFO] [1795744318.992348226] [controller_server]: Reached the goal!
+[component_container_isolated-1] [INFO] [1795744319.025513013] [bt_navigator]: Goal succeeded

@@ -1,0 +1,2 @@
+factory_industrial (400, 278) {'free': 70518, 'occupied': 1986, 'unknown': 36792} known_percent 66.34
+factory_complete (398, 278) {'free': 99536, 'occupied': 2396, 'unknown': 7364} known_percent 93.26

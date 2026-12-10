@@ -1,0 +1,191 @@
+[INFO] [launch]: All log files can be found below /home/binggan/.ros/log/2026-11-25-13-39-46-989474-binggan-virtual-machine-4385
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [4386]
+[INFO] [gzclient-2]: process started with pid [4388]
+[INFO] [robot_state_publisher-3]: process started with pid [4390]
+[INFO] [spawn_entity.py-4]: process started with pid [4392]
+[INFO] [async_slam_toolbox_node-5]: process started with pid [4394]
+[async_slam_toolbox_node-5] [INFO] [1795585192.661462337] [slam_toolbox]: Node using stack size 40000000
+[INFO] [spawn_entity.py-6]: process started with pid [4418]
+[INFO] [spawn_entity.py-7]: process started with pid [4420]
+[INFO] [spawn_entity.py-8]: process started with pid [4422]
+[INFO] [spawn_entity.py-9]: process started with pid [4424]
+[robot_state_publisher-3] [INFO] [1795585193.663580280] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-3] [INFO] [1795585193.663876301] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-3] [INFO] [1795585193.663906247] [robot_state_publisher]: got segment base_top_link
+[robot_state_publisher-3] [INFO] [1795585193.663918780] [robot_state_publisher]: got segment body_back_link
+[robot_state_publisher-3] [INFO] [1795585193.663929811] [robot_state_publisher]: got segment body_link
+[robot_state_publisher-3] [INFO] [1795585193.663940391] [robot_state_publisher]: got segment front_link
+[robot_state_publisher-3] [INFO] [1795585193.663950960] [robot_state_publisher]: got segment head_link
+[robot_state_publisher-3] [INFO] [1795585193.663961460] [robot_state_publisher]: got segment kinect2_camera_frame
+[robot_state_publisher-3] [INFO] [1795585193.664048572] [robot_state_publisher]: got segment kinect2_dock
+[robot_state_publisher-3] [INFO] [1795585193.671361548] [robot_state_publisher]: got segment kinect2_front_frame
+[robot_state_publisher-3] [INFO] [1795585193.671470251] [robot_state_publisher]: got segment kinect2_head_frame
+[robot_state_publisher-3] [INFO] [1795585193.671483986] [robot_state_publisher]: got segment kinect2_ir_optical_frame
+[robot_state_publisher-3] [INFO] [1795585193.671492132] [robot_state_publisher]: got segment kinect2_rgb_optical_frame
+[robot_state_publisher-3] [INFO] [1795585193.671498954] [robot_state_publisher]: got segment laser_link
+[INFO] [spawn_entity.py-10]: process started with pid [4436]
+[INFO] [spawn_entity.py-11]: process started with pid [4438]
+[INFO] [spawn_entity.py-12]: process started with pid [4440]
+[async_slam_toolbox_node-5] [INFO] [1795585193.802508003] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-5] [INFO] [1795585193.803336902] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[INFO] [spawn_entity.py-13]: process started with pid [4444]
+[INFO] [spawn_entity.py-14]: process started with pid [4446]
+[INFO] [spawn_entity.py-15]: process started with pid [4448]
+[INFO] [spawn_entity.py-16]: process started with pid [4450]
+[INFO] [rviz2-17]: process started with pid [4452]
+[INFO] [spawn_entity.py-18]: process started with pid [4454]
+[INFO] [spawn_entity.py-19]: process started with pid [4456]
+[INFO] [spawn_entity.py-20]: process started with pid [4458]
+[INFO] [spawn_entity.py-21]: process started with pid [4460]
+[INFO] [spawn_entity.py-22]: process started with pid [4465]
+[INFO] [spawn_entity.py-23]: process started with pid [4467]
+[spawn_entity.py-4] [INFO] [1795585207.318963145] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-4] [INFO] [1795585207.360655806] [spawn_entity]: Loading entity published on topic robot_description
+[spawn_entity.py-4] [INFO] [1795585207.655510246] [spawn_entity]: Waiting for entity xml on robot_description
+[spawn_entity.py-4] [INFO] [1795585207.878978373] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-4] [INFO] [1795585207.919680845] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-6] [INFO] [1795585209.339816479] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-8] [INFO] [1795585209.349805192] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-6] [INFO] [1795585209.357477577] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/bed.model
+[spawn_entity.py-8] [INFO] [1795585209.374115246] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/tea_table.model
+[spawn_entity.py-6] [INFO] [1795585209.387067923] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-8] [INFO] [1795585209.397547430] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-6] [INFO] [1795585209.406401458] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-8] [INFO] [1795585209.430417668] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-9] [INFO] [1795585210.462080415] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-9] [INFO] [1795585210.475217268] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/bookshelft.model
+[spawn_entity.py-9] [INFO] [1795585210.498862361] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-7] [INFO] [1795585210.508573810] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-9] [INFO] [1795585210.511093183] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-7] [INFO] [1795585210.523668703] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/sofa.model
+[spawn_entity.py-7] [INFO] [1795585210.534628657] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-7] [INFO] [1795585210.575931371] [spawn_entity]: Waiting for service /spawn_entity
+[rviz2-17] [INFO] [1795585211.841628168] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-17] [INFO] [1795585211.842357548] [rviz2]: OpenGl version: 4.3 (GLSL 4.3)
+[spawn_entity.py-12] [INFO] [1795585212.150055680] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-12] [INFO] [1795585212.180813588] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/cupboard.model
+[spawn_entity.py-12] [INFO] [1795585212.255468075] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-12] [INFO] [1795585212.256459047] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-10] [INFO] [1795585212.478891170] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-10] [INFO] [1795585212.503195157] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/table.model
+[spawn_entity.py-10] [INFO] [1795585212.561498121] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-10] [INFO] [1795585212.562756128] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-11] [INFO] [1795585212.865160609] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-11] [INFO] [1795585212.877829140] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/cupboard.model
+[spawn_entity.py-11] [INFO] [1795585212.943504450] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-11] [INFO] [1795585212.967827997] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-14] [INFO] [1795585214.313211901] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-14] [INFO] [1795585214.339417300] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/table.model
+[spawn_entity.py-14] [INFO] [1795585214.399909025] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-14] [INFO] [1795585214.429925305] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-16] [INFO] [1795585215.980789081] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-16] [INFO] [1795585216.041376486] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/table.model
+[spawn_entity.py-16] [INFO] [1795585216.066912165] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-16] [INFO] [1795585216.108758901] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-15] [INFO] [1795585216.860050883] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-15] [INFO] [1795585216.863418193] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/table.model
+[spawn_entity.py-15] [INFO] [1795585216.870284525] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-15] [INFO] [1795585216.873748323] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-13] [INFO] [1795585217.249089538] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-13] [INFO] [1795585217.298705207] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/table.model
+[spawn_entity.py-13] [INFO] [1795585217.387743632] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[rviz2-17] [INFO] [1795585217.430496498] [rviz2]: Stereo is NOT SUPPORTED
+[spawn_entity.py-13] [INFO] [1795585217.433651403] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-21] [INFO] [1795585219.049854759] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-21] [INFO] [1795585219.060942350] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/chair.model
+[spawn_entity.py-18] [INFO] [1795585219.094819313] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-21] [INFO] [1795585219.115325881] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-18] [INFO] [1795585219.128151190] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/chair.model
+[spawn_entity.py-21] [INFO] [1795585219.136325605] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-18] [INFO] [1795585219.181962725] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-18] [INFO] [1795585219.198678378] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-20] [INFO] [1795585219.258772252] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-20] [INFO] [1795585219.268156810] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/chair.model
+[spawn_entity.py-20] [INFO] [1795585219.309751225] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-20] [INFO] [1795585219.350408760] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-19] [INFO] [1795585219.699235020] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-19] [INFO] [1795585219.705901272] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/chair.model
+[spawn_entity.py-19] [INFO] [1795585219.714017305] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-19] [INFO] [1795585219.725018166] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-23] [INFO] [1795585219.820754711] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-23] [INFO] [1795585219.822189188] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/bottles/green_bottle.model
+[spawn_entity.py-23] [INFO] [1795585219.826219556] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-23] [INFO] [1795585219.826777045] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-22] [INFO] [1795585220.014524838] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-22] [INFO] [1795585220.027276544] [spawn_entity]: Loading entity XML from file /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/models/bottles/red_bottle.model
+[spawn_entity.py-22] [INFO] [1795585220.041878187] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-22] [INFO] [1795585220.049711508] [spawn_entity]: Waiting for service /spawn_entity
+[rviz2-17] [WARN] [1795585221.207640281] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[rviz2-17] [WARN] [1795585221.655155289] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[spawn_entity.py-11] [INFO] [1795585225.055209104] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-20] [INFO] [1795585225.058661805] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-21] [INFO] [1795585225.071555858] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-7] [INFO] [1795585225.081961132] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-9] [INFO] [1795585225.084972054] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-18] [INFO] [1795585225.090364428] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-14] [INFO] [1795585225.093927351] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-19] [INFO] [1795585225.094938293] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-4] [INFO] [1795585225.099604920] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-12] [INFO] [1795585225.101581932] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-22] [INFO] [1795585225.106264181] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-16] [INFO] [1795585225.107870863] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-15] [INFO] [1795585225.107903473] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-13] [INFO] [1795585225.116883862] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-23] [INFO] [1795585225.119456731] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-10] [INFO] [1795585225.123170473] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-8] [INFO] [1795585225.309273296] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-6] [INFO] [1795585225.309929705] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-11] [INFO] [1795585225.357803884] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [cupboard_0]
+[spawn_entity.py-15] [INFO] [1795585225.812555171] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [dinning_table_2]
+[INFO] [spawn_entity.py-11]: process has finished cleanly [pid 4438]
+[spawn_entity.py-20] [INFO] [1795585226.332747143] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [chair_2]
+[INFO] [spawn_entity.py-15]: process has finished cleanly [pid 4448]
+[INFO] [spawn_entity.py-20]: process has finished cleanly [pid 4458]
+[spawn_entity.py-9] [INFO] [1795585227.246057793] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [bookshelft]
+[spawn_entity.py-23] [INFO] [1795585227.826251444] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [green_bottle]
+[INFO] [spawn_entity.py-9]: process has finished cleanly [pid 4424]
+[spawn_entity.py-10] [INFO] [1795585228.302216289] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [kitchen_table]
+[INFO] [spawn_entity.py-23]: process has finished cleanly [pid 4467]
+[spawn_entity.py-13] [INFO] [1795585228.786774187] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [dinning_table_0]
+[INFO] [spawn_entity.py-10]: process has finished cleanly [pid 4436]
+[spawn_entity.py-7] [INFO] [1795585229.325417419] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [sofa]
+[INFO] [spawn_entity.py-13]: process has finished cleanly [pid 4444]
+[INFO] [spawn_entity.py-7]: process has finished cleanly [pid 4420]
+[gzserver-1] [INFO] [1795585230.323973217] [wpb_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[gzserver-1] [INFO] [1795585231.620270148] [kinect2.kinect2_depth_control]: Publishing camera info to [/kinect2/sd/camera_info]
+[gzserver-1] [INFO] [1795585231.662998871] [kinect2.kinect2_depth_control]: Publishing depth camera info to [/kinect2/sd/depth/camera_info]
+[gzserver-1] [INFO] [1795585231.675910801] [kinect2.kinect2_depth_control]: Publishing pointcloud to [/kinect2/sd/points]
+[gzserver-1] [INFO] [1795585231.935710725] [kinect2.kinect2_qhd_rgb_controller]: Publishing camera info to [/kinect2/qhd/camera_info]
+[gzserver-1] [INFO] [1795585232.176833834] [kinect2.kinect2_rgb_controller]: Publishing camera info to [/kinect2/hd/camera_info]
+[spawn_entity.py-4] [INFO] [1795585232.979512035] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [wpb_home]
+[INFO] [spawn_entity.py-4]: process has finished cleanly [pid 4392]
+[gzserver-1] [INFO] [1795585234.049041340] [base_controller]: Subscribed to [/cmd_vel]
+[gzserver-1] [INFO] [1795585234.097221571] [base_controller]: Advertise odometry on [/odom]
+[gzserver-1] [INFO] [1795585234.145762234] [base_controller]: Publishing odom transforms between [odom] and [base_footprint]
+[spawn_entity.py-19] [INFO] [1795585234.815274798] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [chair_1]
+[spawn_entity.py-12] [INFO] [1795585235.399662696] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [cupboard_1]
+[INFO] [spawn_entity.py-19]: process has finished cleanly [pid 4456]
+[spawn_entity.py-8] [INFO] [1795585235.942181821] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [tea_table]
+[async_slam_toolbox_node-5] Info: clipped range threshold to be within minimum and maximum range!
+[async_slam_toolbox_node-5] Registering sensor: [Custom Described Lidar]
+[rviz2-17] [INFO] [1795585236.215356025] [rviz2]: Trying to create a map of size 277 x 277 using 1 swatches
+[INFO] [spawn_entity.py-12]: process has finished cleanly [pid 4440]
+[rviz2-17] [ERROR] [1795585236.270204259] [rviz2]: Vertex Program:rviz/glsl120/indexed_8bit_image.vert Fragment Program:rviz/glsl120/indexed_8bit_image.frag GLSL link result : 
+[rviz2-17] active samplers with a different type refer to the same texture image unit
+[spawn_entity.py-6] [INFO] [1795585236.344979426] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [bed]
+[INFO] [spawn_entity.py-8]: process has finished cleanly [pid 4422]
+[INFO] [spawn_entity.py-6]: process has finished cleanly [pid 4418]
+[gzclient-2] context mismatch in svga_surface_destroy
+[gzclient-2] context mismatch in svga_surface_destroy
+[rviz2-17] [INFO] [1795585257.770421976] [rviz2]: Message Filter dropping message: frame 'laser_link' at time 0.780 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-17] [INFO] [1795585599.343240273] [rviz2]: Trying to create a map of size 278 x 277 using 1 swatches
+[rviz2-17] [INFO] [1795604951.954164953] [rviz2]: Trying to create a map of size 277 x 277 using 1 swatches
+[rviz2-17] [INFO] [1795604952.629687966] [rviz2]: Trying to create a map of size 278 x 277 using 1 swatches
+[rviz2-17] [ERROR] [1795605948.130910985] [rviz2]: Lookup would require extrapolation into the past.  Requested time 3459.030000 but the earliest data is at time 3467.280000, when looking up transform from frame [laser_link] to frame [map]
+[rviz2-17] [ERROR] [1795606178.680682706] [rviz2]: Lookup would require extrapolation into the past.  Requested time 3564.639000 but the earliest data is at time 3565.639000, when looking up transform from frame [laser_link] to frame [map]
+[rviz2-17] [ERROR] [1795606300.290210276] [rviz2]: Lookup would require extrapolation into the past.  Requested time 3616.943000 but the earliest data is at time 3624.580000, when looking up transform from frame [laser_link] to frame [map]
+[rviz2-17] [ERROR] [1795606326.731820373] [rviz2]: Lookup would require extrapolation into the past.  Requested time 3634.343000 but the earliest data is at time 3640.130000, when looking up transform from frame [laser_link] to frame [map]
+[rviz2-17] [ERROR] [1795606364.122051293] [rviz2]: Lookup would require extrapolation into the past.  Requested time 3661.412000 but the earliest data is at time 3662.180000, when looking up transform from frame [laser_link] to frame [map]
+[rviz2-17] [ERROR] [1795606413.490533750] [rviz2]: Lookup would require extrapolation into the past.  Requested time 3684.824000 but the earliest data is at time 3688.080000, when looking up transform from frame [laser_link] to frame [map]
+[rviz2-17] [ERROR] [1795606446.126804149] [rviz2]: Lookup would require extrapolation into the past.  Requested time 3700.239000 but the earliest data is at time 3705.330000, when looking up transform from frame [laser_link] to frame [map]
