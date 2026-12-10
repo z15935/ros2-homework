@@ -1,7 +1,0 @@
-2026-11-27T09:54:04+08:00 START baseline
-2026-11-27T10:00:37+08:00 FINISH baseline status=0 path=/home/binggan/Desktop/model/results/delivery-20261127-095404-G9OUAB
-2026-11-27T10:00:37+08:00 START offset
-2026-11-27T10:07:42+08:00 FINISH offset status=0 path=/home/binggan/Desktop/model/results/delivery-20261127-100037-x52VqT
-2026-11-27T10:07:42+08:00 START missing-marker
-2026-11-27T10:11:50+08:00 FINISH missing-marker status=1 path=/home/binggan/Desktop/model/results/delivery-20261127-100742-MxZGCn
-VALIDATION_BATCH_FINISHED

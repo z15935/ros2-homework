@@ -1,9 +1,0 @@
-Check complete
-Starting >>> factory_tasks
-Starting >>> wpr_simulation2
-[Processing: factory_tasks, wpr_simulation2]
-[Processing: factory_tasks, wpr_simulation2]
-Finished <<< factory_tasks [1min 2s]
-Finished <<< wpr_simulation2 [1min 13s]
-
-Summary: 2 packages finished [1min 36s]
