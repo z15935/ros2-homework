@@ -1,0 +1,40 @@
+[37;1m2026-11-26 12:04:21.989 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port17911: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+Initial odometry (-5.999987754611633, -0.4999973302585695, -2.104927022310984e-06)
+Reached (-8, -0.5) (-7.863413466781864, -0.6076006472333628, 2.732474075694852)
+Reached (-8, 5.3) (-8.06379542837959, 5.134254065273299, 1.4601373250054717)
+Reached (-2.5, 5.3) (-2.6674231185349147, 5.344724472301249, -0.04906626681166209)
+Reached (-8, 5.3) (-7.849898122927126, 5.2093365799718825, 2.8254403672256925)
+Reached (-8, -5.9) (-8.0514914577568, -5.730910529592667, -1.4847584703956271)
+Reached (-1.1, -5.9) (-1.271894232665474, -5.940383817744809, 0.04511707237209074)
+Reached (-1.1, -2.5) (-1.0530952240317488, -2.671491204194859, 1.6314914364394477)
+Reached (-1.7, -0.4) (-1.599931409285993, -0.5490436723470792, 2.077919930791545)
+Reached (0, -0.1) (-0.17167784804267489, -0.14486434442625593, 0.1566016002610991)
+Reached (7.9, 0) (7.7395237141073014, -0.07267473203736692, 0.20359043295285995)
+Reached (7.9, -5.9) (7.953799994580261, -5.736408682918288, -1.6541861692061188)
+Reached (2.1, -5.9) (2.2728795746080324, -5.944399310973881, 3.0860587366883503)
+Reached (2.1, -1.9) (2.056530651387242, -2.065561096160802, 1.5110021184918185)
+Reached (4.0, -0.2) (3.8664418909252793, -0.31431922482637326, 0.6790515908364145)
+Reached (7.9, 0) (7.731122905671303, -0.061273164633263905, 0.15773637035050156)
+Reached (7.9, 5.5) (7.942360274651435, 5.330082632067466, 1.6297113199836637)
+Reached (1.65, 5.5) (1.8221476199122846, 5.536462830384509, -3.105110695782996)
+Reached (0.1, 2.4) (0.2041559705875397, 2.543460299173666, -2.1330177228137557)
+Reached (0, 0) (0.028591953468268795, 0.17726932284914904, -1.6340513580770637)
+Reached (-6, -0.5) (-5.840131053011515, -0.4173069529821342, -2.7894789498782506)
+[37;1m2026-11-26 12:09:30.224 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port17911: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+[INFO] [1795666171.212350908] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795666171.241937059] [map_saver]: Creating
+[INFO] [1795666171.282671136] [map_saver]: Configuring
+[INFO] [1795666171.374839780] [map_saver]: Saving map from 'map' topic to '/home/binggan/Desktop/model/maps/factory_latest' file
+[WARN] [1795666171.382429092] [map_saver]: Free threshold unspecified. Setting it to default value: 0.250000
+[WARN] [1795666171.382466993] [map_saver]: Occupied threshold unspecified. Setting it to default value: 0.650000
+[WARN] [1795666171.612797945] [map_io]: Image format unspecified. Setting it to: pgm
+[INFO] [1795666171.625110569] [map_io]: Received a 399 X 279 map @ 0.05 m/pix
+[INFO] [1795666172.132382665] [map_io]: Writing map occupancy data to /home/binggan/Desktop/model/maps/factory_latest.pgm
+[INFO] [1795666172.176159667] [map_io]: Writing map metadata to /home/binggan/Desktop/model/maps/factory_latest.yaml
+[INFO] [1795666172.176889288] [map_io]: Map saved
+[INFO] [1795666172.199834584] [map_saver]: Map saved successfully
+[INFO] [1795666172.238719123] [map_saver]: Destroying
+FACTORY_LATEST_MAP_SAVED

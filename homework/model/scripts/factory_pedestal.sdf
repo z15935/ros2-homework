@@ -1,0 +1,9 @@
+<sdf version="1.6">
+  <model name="factory_pedestal">
+    <static>true</static>
+    <link name="support">
+      <collision name="body"><pose>0 0 .265 0 0 0</pose><geometry><box><size>.28 .30 .53</size></box></geometry></collision>
+      <visual name="body"><pose>0 0 .265 0 0 0</pose><geometry><box><size>.28 .30 .53</size></box></geometry><material><ambient>.19 .35 .48 1</ambient><diffuse>.19 .35 .48 1</diffuse></material></visual>
+    </link>
+  </model>
+</sdf>

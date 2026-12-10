@@ -1,0 +1,12 @@
+DISPLAY_READY
+Gazebo master http://127.0.0.1:50481, server 4657
+CONTROLLER_READY
+BOX-P01 at (157, 149), depth=1.279 m, four consecutive frames
+INITIAL_BOX (-7.550000819599123, -2.99999904840726, 0.6000005785879667)
+SUCTION True
+LIFTED_BOX (-7.508264440427006, -3.000198339638773, 0.696179363922654)
+CARRIED_BOX (-7.895488702267181, -3.9996492245254642, 0.6962212623851599)
+SUCTION False
+RELEASED_BOX (-7.8948091426526155, -3.999219534714347, 0.07000061551894851)
+PICK_CARRY_RELEASE_VERIFIED
+/home/binggan/Desktop/model/scripts/factory_pick_stage.sh: line 55:  4657 Killed                  gzserver --verbose "$world" -s libgazebo_ros_init.so -s libgazebo_ros_factory.so > "results/factory_${mode}_gazebo.log" 2>&1

@@ -1,0 +1,7 @@
+error creating node: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/guard_condition.c:67
+Traceback (most recent call last):
+  File "/home/binggan/Desktop/model/scripts/factory_perception.py", line 72, in <module>
+    main()
+  File "/home/binggan/Desktop/model/scripts/factory_perception.py", line 65, in main
+    raise RuntimeError(f'BOX-P01 label not detected with valid depth, RGB frames={frames}, depth={depth is not None}')
+RuntimeError: BOX-P01 label not detected with valid depth, RGB frames=0, depth=False

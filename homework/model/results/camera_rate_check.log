@@ -1,0 +1,9 @@
+2026年 11月 26日 星期四 13:54:42 CST
+  14454 RLl  42.1 gzserver        gzserver /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/worlds/model_factory.world                 -slibgazebo_ros_init.so -slibgazebo_ros_factory.so -slibgazebo_ros_force_system.so
+  14456 RLl  25.3 gzclient        gzclient --gui-client-plugin=libgazebo_ros_eol_gui.so
+  14498 Rl   22.7 rviz2           /opt/ros/humble/lib/rviz2/rviz2 -d /home/binggan/Desktop/model/src/classic-gz-wpr_simulation/install/wpr_simulation2/share/wpr_simulation2/rviz/slam.rviz --ros-args -r __node:=rviz2 --params-file /tmp/launch_params_idr00f3d
+  19735 Sl   29.8 component_conta /opt/ros/humble/lib/rclcpp_components/component_container_isolated --ros-args --log-level info --ros-args -r __node:=nav2_container --params-file /tmp/launch_params_se2462n3 --params-file /tmp/launch_params_hz5h1wmt -r /tf:=tf -r /tf_static:=tf_static
+  73828 SLsl  3.2 python3         python3 -u /home/binggan/Desktop/model/scripts/factory_camera_live.py /kinect2/qhd/image_raw
+  79579 SLsl  2.9 python3         /usr/bin/python3 -u /home/binggan/Desktop/model/scripts/camera_gtk.py
+  84168 S     0.0 grep            grep -E camera_gtk|factory_camera_live|gzserver|gzclient|rviz2|nav2_container
+WARNING: topic [/kinect2/qhd/image_raw] does not appear to be published yet

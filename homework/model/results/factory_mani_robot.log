@@ -1,0 +1,43 @@
+[INFO] [launch]: All log files can be found below /home/binggan/.ros/log/2026-11-26-20-53-58-446421-binggan-virtual-machine-4709
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [4714]
+[INFO] [spawn_entity.py-2]: process started with pid [4716]
+[robot_state_publisher-1] [INFO] [1795697639.377175239] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-1] [INFO] [1795697639.377500455] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-1] [INFO] [1795697639.377530169] [robot_state_publisher]: got segment base_top_link
+[robot_state_publisher-1] [INFO] [1795697639.377541630] [robot_state_publisher]: got segment body_back_link
+[robot_state_publisher-1] [INFO] [1795697639.377551068] [robot_state_publisher]: got segment body_link
+[robot_state_publisher-1] [INFO] [1795697639.377560044] [robot_state_publisher]: got segment front_holder_link
+[robot_state_publisher-1] [INFO] [1795697639.377568990] [robot_state_publisher]: got segment front_link
+[robot_state_publisher-1] [INFO] [1795697639.377578358] [robot_state_publisher]: got segment head_link
+[robot_state_publisher-1] [INFO] [1795697639.377586943] [robot_state_publisher]: got segment kinect2_camera_frame
+[robot_state_publisher-1] [INFO] [1795697639.377595960] [robot_state_publisher]: got segment kinect2_dock
+[robot_state_publisher-1] [INFO] [1795697639.377604866] [robot_state_publisher]: got segment kinect2_front_frame
+[robot_state_publisher-1] [INFO] [1795697639.377613772] [robot_state_publisher]: got segment kinect2_head_frame
+[robot_state_publisher-1] [INFO] [1795697639.377622759] [robot_state_publisher]: got segment kinect2_ir_optical_frame
+[robot_state_publisher-1] [INFO] [1795697639.377631856] [robot_state_publisher]: got segment kinect2_rgb_optical_frame
+[robot_state_publisher-1] [INFO] [1795697639.377641002] [robot_state_publisher]: got segment laser_link
+[robot_state_publisher-1] [INFO] [1795697639.377652022] [robot_state_publisher]: got segment mani_elbow
+[robot_state_publisher-1] [INFO] [1795697639.377662131] [robot_state_publisher]: got segment mani_forearm
+[robot_state_publisher-1] [INFO] [1795697639.377672760] [robot_state_publisher]: got segment mani_left_finger
+[robot_state_publisher-1] [INFO] [1795697639.377683410] [robot_state_publisher]: got segment mani_left_finger_tip
+[robot_state_publisher-1] [INFO] [1795697639.377693779] [robot_state_publisher]: got segment mani_lift
+[robot_state_publisher-1] [INFO] [1795697639.377703667] [robot_state_publisher]: got segment mani_right_finger
+[robot_state_publisher-1] [INFO] [1795697639.377714787] [robot_state_publisher]: got segment mani_right_finger_tip
+[spawn_entity.py-2] [INFO] [1795697640.772529297] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-2] [INFO] [1795697640.773175591] [spawn_entity]: Loading entity published on topic robot_description
+[spawn_entity.py-2] [INFO] [1795697640.785842815] [spawn_entity]: Waiting for entity xml on robot_description
+[spawn_entity.py-2] [INFO] [1795697640.799559582] [spawn_entity]: Waiting for service /spawn_entity, timeout = 180
+[spawn_entity.py-2] [INFO] [1795697640.800505324] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-2] [INFO] [1795697640.816699459] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-2] [INFO] [1795697645.311438320] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [wpb_home_mani]
+[INFO] [spawn_entity.py-2]: process has finished cleanly [pid 4716]
+[INFO] [ros2-3]: process started with pid [4742]
+[ros2-3] Successfully loaded controller joint_state_broadcaster into state active
+[INFO] [ros2-3]: process has finished cleanly [pid 4742]
+[INFO] [ros2-4]: process started with pid [4766]
+[ros2-4] [INFO] [1795697652.197072076] [_ros2cli_4766]: waiting for service /controller_manager/load_controller to become available...
+[ros2-4] Successfully loaded controller manipulator_controller into state active
+[INFO] [ros2-4]: process has finished cleanly [pid 4766]
+[INFO] [wpb_home_mani_sim-5]: process started with pid [4784]
+[robot_state_publisher-1] [WARN] [1795737774.119676857] [robot_state_publisher]: Moved backwards in time, re-publishing joint transforms!

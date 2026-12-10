@@ -1,0 +1,2 @@
+factory_complete (398, 278) {'free': 99536, 'occupied': 2396, 'unknown': 7364} known_percent 93.26
+factory_latest (399, 279) {'free': 98767, 'occupied': 2763, 'unknown': 7766} known_percent 92.89
